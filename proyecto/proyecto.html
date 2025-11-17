@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Herramientas</title>
+   <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Herra<span>Mientas</span></div>
+                <div class="cart-icon">
+                    🛒
+                    <div class="cart-count">0</div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <main class="container">
+        <section class="products-section">
+            <h2 class="section-title">Nuestras Herramientas</h2>
+            <div class="products-grid" id="products-grid">
+            </div>
+        </section>
+        
+        <section class="cart-section">
+            <h2 class="section-title">Tu Carrito de Compras</h2>
+            <div class="cart-items" id="cart-items">
+
+                <div class="empty-cart">
+                    <p>Tu carrito está vacío</p>
+                </div>
+            </div>
+            <div class="cart-summary" id="cart-summary" style="display: none;">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Envío:</span>
+                    <span id="shipping">$0.00</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total:</span>
+                    <span id="total">$0.00</span>
+                </div>
+                <button class="checkout-btn">Proceder al Pago</button>
+            </div>
+        </section>
+    </main>
+    <script src="proyecto.js"></script>
+</body>
+</html>
